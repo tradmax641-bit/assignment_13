@@ -31,3 +31,6 @@ bin/
 echo node_modules/ >> .gitignore
 echo .idea/ >> .gitignore
 echo *.iml >> .gitignore
+node_modules/
+.idea/
+*.iml
